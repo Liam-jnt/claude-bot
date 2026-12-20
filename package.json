@@ -1,0 +1,13 @@
+{
+  "name": "claude-bot-simulation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bot crypto en mode simulation (argent fictif) : 7 stratégies, actus, posts de Trump, baleines Hyperliquid, indice peur/avidité, arrêt d'urgence.",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
